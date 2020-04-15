@@ -1,0 +1,1 @@
+Oikeudet tekemisiin lukevat jokaisessa kansiossa erikseen
